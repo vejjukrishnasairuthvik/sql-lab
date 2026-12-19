@@ -1,0 +1,36 @@
+{
+  "name": "sql-mastery-lab",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "verify": "tsx scripts/verify.ts",
+    "smoke": "node scripts/smoke.mjs",
+    "verify:all": "npm run verify && npm run build && npm run smoke"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.8.1",
+    "@codemirror/lang-sql": "^6.9.1",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.6",
+    "codemirror": "^6.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0",
+    "@codemirror/language": "^6.13.1",
+    "@lezer/highlight": "^1.2.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/sql.js": "^1.4.10",
+    "@vitejs/plugin-react": "^5.1.1",
+    "puppeteer-core": "^24.32.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6"
+  }
+}
